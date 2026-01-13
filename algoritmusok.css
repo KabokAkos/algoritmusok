@@ -1,0 +1,85 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fff;
+  margin: 30px;
+  color: #333;
+}
+
+.container {
+  max-width: 1100px;
+}
+
+h1 {
+  font-size: 36px;
+  font-weight: 400;
+  color: #8a8a8a;
+  margin-bottom: 25px;
+}
+
+.admonition {
+  border-radius: 8px;
+  margin-bottom: 20px;
+  overflow: hidden;
+}
+
+.admonition-header {
+  display: flex;
+  align-items: center;
+  padding: 10px 15px;
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.admonition-body {
+  padding: 15px 20px;
+  line-height: 1.6;
+}
+
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  font-size: 14px;
+  margin-right: 10px;
+  color: #fff;
+}
+
+.admonition.info {
+  border: 1px solid #3fb6c6;
+}
+
+.admonition.info .admonition-header {
+  background: #e9f6f8;
+  color: #167a8a;
+}
+
+.admonition.info .icon {
+  background: #3fb6c6;
+}
+
+.admonition.warning {
+  border: 1px solid #f2b37a;
+}
+
+.admonition.warning .admonition-header {
+  background: #fff2e6;
+  color: #a85c00;
+}
+
+.admonition.warning .icon {
+  background: #f39c12;
+}
+
+ul {
+  margin: 10px 0 0 20px;
+}
+
+code {
+  background: #f3f3f3;
+  padding: 2px 4px;
+  border-radius: 4px;
+  font-size: 0.95em;
+}
